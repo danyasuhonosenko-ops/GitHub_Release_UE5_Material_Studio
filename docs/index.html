@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NeuroPlugin Lab — AI PBR Material Studio v2.1.5</title>
+  <meta name="description" content="NeuroPlugin Lab — универсальная AI и процедурная студия PBR-материалов v2.1.5 для Unreal Engine 5.4–5.8, Blender 3.6–5.1+ и Autodesk 3ds Max 2022–2026 (Corona). Оплата МИР/СБП (Tribute), Gumroad и Telegram Stars." />
+  <meta name="theme-color" content="#060911" />
+  <meta property="og:title" content="NeuroPlugin Lab — AI PBR Material Studio v2.1.5" />
+  <meta property="og:description" content="Zero-C++ AI & Procedural PBR Studio for UE 5.4–5.8, Blender & 3ds Max Corona. One shared wallet, pay-as-you-go, Free Edition available." />
+  <meta property="og:image" content="assets/product-showcase.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-cyan" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-gold" aria-hidden="true"></div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="NeuroPlugin Lab">
+        <img src="assets/logo.png" alt="NeuroPlugin Lab" class="brand-logo" width="40" height="40" />
+        <span class="brand-text">
+          <span class="brand-name">NEUROPLUGIN <span class="brand-accent">LAB</span></span>
+          <span class="brand-sub" data-i18n="brand.sub">3D &amp; AI Pipeline Studio</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#product" data-i18n="nav.product">Продукт</a>
+        <a href="#features" data-i18n="nav.features">Возможности</a>
+        <a href="#pricing" data-i18n="nav.pricing">Оплата и тарифы</a>
+        <a href="#platforms" data-i18n="nav.platforms">Платформы</a>
+        <a href="#resources" data-i18n="nav.resources">Ресурсы</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="ru" aria-pressed="true">RU</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#pricing" class="btn btn-primary btn-sm header-cta" data-i18n="nav.cta">Купить кредиты</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="product">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="assets/hero-banner.jpg" alt="" class="hero-banner-img" />
+      </div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="pulse-dot"></span>
+            <span class="mono" data-i18n="hero.badge">NEUROPLUGIN LAB • PRODUCT #01 • v2.1.5</span>
+          </div>
+
+          <h1 class="hero-title">
+            AI PBR Material <span class="text-gradient">Studio</span>
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            Универсальная Zero-C++ студия AI и процедурных PBR-материалов для <strong>Unreal Engine 5.4–5.8</strong>, <strong>Blender 3.6–5.1+ (Cycles/EEVEE)</strong> и <strong>Autodesk 3ds Max 2022–2026 (Corona)</strong>. Единый кошелёк и Copy ID для всех трёх DCC — без подписок.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#pricing" class="btn btn-primary btn-lg">
+              <span data-i18n="hero.ctaBuy">Выбрать форму оплаты</span>
+              <svg viewBox="0 0 20 20" fill="none" class="btn-icon" aria-hidden="true"><path d="M4 10h12m0 0-4.5-4.5M16 10l-4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#platforms" class="btn btn-secondary btn-lg" data-i18n="hero.ctaFree">Скачать Free Edition</a>
+          </div>
+
+          <div class="spec-chips">
+            <span class="spec-chip mono">
+              <span class="chip-dot chip-gold"></span>
+              <span data-i18n="hero.chip1">5 PBR-карт (Albedo · Normal · Roughness · AO · Height)</span>
+            </span>
+            <span class="spec-chip mono">
+              <span class="chip-dot chip-cyan"></span>
+              <span data-i18n="hero.chip2">1K / 2K / 4K</span>
+            </span>
+            <span class="spec-chip mono">
+              <span class="chip-dot chip-gold"></span>
+              <span data-i18n="hero.chip3">3 DCC · 1 Wallet</span>
+            </span>
+            <span class="spec-chip mono">
+              <span class="chip-dot chip-cyan"></span>
+              <span data-i18n="hero.chip4">Free Offline + Local ComfyUI</span>
+            </span>
+            <span class="spec-chip mono">
+              <span class="chip-dot chip-gold"></span>
+              <span data-i18n="hero.chip5">MCP Server + Code Mode (AI Agents)</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="video-card" id="youtubeCard" role="button" tabindex="0" aria-label="Play AI PBR Material Studio demo video">
+            <div class="video-frame" id="youtubeFrame">
+              <img src="assets/yt-thumb-ru.jpg" alt="AI PBR Material Studio Demo" class="video-thumb" id="youtubeThumb" width="1280" height="720" />
+              <div class="video-overlay">
+                <span class="play-btn" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M8 5.14v13.72a1 1 0 0 0 1.5.86l11-6.86a1 1 0 0 0 0-1.72l-11-6.86A1 1 0 0 0 8 5.14Z"/></svg>
+                </span>
+                <span class="video-pill mono" data-i18n="hero.videoBadge">ДЕМО-ОБЗОР • 1 КЛИК ЗАГРУЗКИ</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-media-meta">
+            <span class="muted" data-i18n="hero.videoNote">Видео загружается только по клику (youtube-nocookie)</span>
+            <a href="https://www.youtube.com/@NeuroPluginLab" target="_blank" rel="noopener noreferrer" class="inline-link">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+              <span>@NeuroPluginLab</span>
+            </a>
+          </div>
+
+          <div class="dcc-strip">
+            <div class="dcc-item">
+              <span class="dcc-name">Unreal Engine</span>
+              <span class="dcc-ver mono">5.4 – 5.8</span>
+            </div>
+            <div class="dcc-divider" aria-hidden="true"></div>
+            <div class="dcc-item">
+              <span class="dcc-name">Blender</span>
+              <span class="dcc-ver mono">3.6 – 5.1+</span>
+            </div>
+            <div class="dcc-divider" aria-hidden="true"></div>
+            <div class="dcc-item">
+              <span class="dcc-name">3ds Max</span>
+              <span class="dcc-ver mono">2022 – 2026 Corona</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free vs Cloud AI Split -->
+    <section class="section section-compact">
+      <div class="container">
+        <div class="split-cards">
+          <article class="split-card split-gold">
+            <div class="split-header">
+              <span class="badge badge-gold mono" data-i18n="split.freeBadge">FREE FOREVER • $0</span>
+              <h2 data-i18n="split.freeTitle">Полная офлайн-студия бесплатно</h2>
+            </div>
+            <p class="split-desc" data-i18n="split.freeDesc">
+              Все встроенные инструменты сборки, смешивания, антитайлинга и работы с локальным ComfyUI открыты навсегда без подписки и без обязательных платежей.
+            </p>
+            <ul class="check-list">
+              <li data-i18n="split.free1">Auto Master Material Builder, 4-Layer Corona-Style Mixer и Anti-Tiling Studio</li>
+              <li data-i18n="split.free2">Procedural Seams &amp; Tiles, 4-Channel R/G/B/A Mesh Paint и Polygon ID Raycast</li>
+              <li data-i18n="split.free3">1-Click Deferred Decals и 3D WPO/POM Displacement</li>
+              <li data-i18n="split.free4">0-Gen мгновенный синтез металлов (Polished/Brushed) и офлайн-сборщик From Maps</li>
+              <li data-i18n="split.free5">Бесплатный режим Local ComfyUI на вашей видеокарте (0 кредитов)</li>
+            </ul>
+          </article>
+
+          <article class="split-card split-cyan">
+            <div class="split-header">
+              <span class="badge badge-cyan mono" data-i18n="split.cloudBadge">CLOUD AI • PAY-AS-YOU-GO</span>
+              <h2 data-i18n="split.cloudTitle">Облачная AI-генерация без 24 ГБ GPU</h2>
+            </div>
+            <p class="split-desc" data-i18n="split.cloudDesc">
+              Не нужно ставить ComfyUI или держать мощную видеокарту — получайте бесшовные 5-картовые PBR-материалы прямо внутри движка за одноразовые ключи.
+            </p>
+            <div class="gen-rate-grid">
+              <div class="gen-rate">
+                <span class="gen-res mono">1K PBR</span>
+                <span class="gen-cost">1 Gen</span>
+              </div>
+              <div class="gen-rate">
+                <span class="gen-res mono">2K PBR</span>
+                <span class="gen-cost">2 Gens</span>
+              </div>
+              <div class="gen-rate">
+                <span class="gen-res mono">4K PBR</span>
+                <span class="gen-cost">3 Gens</span>
+              </div>
+            </div>
+            <ul class="check-list check-cyan">
+              <li data-i18n="split.cloud1">Кредиты никогда не сгорают — платите только за нужные пакеты</li>
+              <li data-i18n="split.cloud2">Единый баланс и Copy ID работают сразу в UE5, Blender и 3ds Max</li>
+              <li data-i18n="split.cloud3">Мгновенная выдача одноразового 12-словного ключа активации</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Capabilities Bento Grid -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker mono" data-i18n="features.kicker">ВОЗМОЖНОСТИ СТУДИИ</span>
+          <h2 class="section-title" data-i18n="features.title">От идеи до готового PBR-шейдера за один клик</h2>
+          <p class="section-subtitle" data-i18n="features.subtitle">
+            Архитектурный инструментарий без ручной сборки спагетти из нод — подходит для интерьеров, экстерьеров и real-time пайплайнов.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card">
+            <div class="icon-box icon-cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 12l8-4.5M12 12v9M12 12 4 7.5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 data-i18n="feat.f1Title">AI 5-Map PBR Synthesis</h3>
+            <p data-i18n="feat.f1Desc">Генерация бесшовных Albedo, Normal, Roughness, AO и Height в 1K, 2K или 4K с автоматическим лечением артефактов Normal/Height.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="icon-box icon-gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 3 8l9 5 9-5-9-5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 data-i18n="feat.f2Title">4-Layer Mixer &amp; Anti-Tiling</h3>
+            <p data-i18n="feat.f2Desc">Многослойное смешивание в стиле Corona, процедурные маски и встроенный Anti-Tiling Studio для устранения видимого повтора текстур.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="icon-box icon-gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.6"/><rect x="13" y="3" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.6"/><rect x="3" y="13" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.6"/><rect x="13" y="13" width="8" height="8" rx="1" stroke="currentColor" stroke-width="1.6"/></svg>
+            </div>
+            <h3 data-i18n="feat.f3Title">Procedural Seams &amp; 3D WPO</h3>
+            <p data-i18n="feat.f3Desc">Генератор швов, плитки и раскладок плюс реальный 3D Displacement через Subdivision + WPO/POM для выразительного рельефа.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="icon-box icon-cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 2v4m0 12v4M2 12h4m12 0h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+            </div>
+            <h3 data-i18n="feat.f4Title">Polygon ID, Mesh Paint &amp; Decals</h3>
+            <p data-i18n="feat.f4Desc">Raycast-выделение полигонов, назначение слотов по граням, 4-канальный R/G/B/A Vertex Paint и Deferred Decals в один клик.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="icon-box icon-gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 data-i18n="feat.f5Title">0-Gen Metals &amp; Offline From Maps</h3>
+            <p data-i18n="feat.f5Desc">Мгновенный физически корректный синтез полированных и шлифованных металлов за 0 кредитов плюс сборка из любых готовых карт.</p>
+          </article>
+
+          <article class="bento-card">
+            <div class="icon-box icon-cyan" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M7 7h10v10H7z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 10V4h6M20 10V4h-6M4 14v6h6M20 14v6h-6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 data-i18n="feat.f6Title">3 DCC · Единый кошелёк</h3>
+            <p data-i18n="feat.f6Desc">Один аппаратный Copy ID и общий баланс кредитов синхронно работают в Unreal Engine 5.4–5.8, Blender 3.6–5.1+ и 3ds Max 2022–2026.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Pricing & Payment Methods -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker mono" data-i18n="pricing.kicker">ФОРМЫ ОПЛАТЫ И ТАРИФЫ</span>
+          <h2 class="section-title" data-i18n="pricing.title">Выберите удобный способ оплаты</h2>
+          <p class="section-subtitle" data-i18n="pricing.subtitle">
+            Все пакеты дают одноразовый 12-словный ключ без срока действия. Переключайте вкладки ниже, чтобы увидеть цены и прямые ссылки оплаты.
+          </p>
+        </div>
+
+        <!-- 3 Payment Method Tabs -->
+        <div class="payment-tabs" role="tablist" aria-label="Payment methods">
+          <button type="button" class="pay-tab active" role="tab" aria-selected="true" data-method="tribute">
+            <span class="pay-tab-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><rect x="2.5" y="5" width="19" height="14" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M2.5 9.5h19M6.5 14h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </span>
+            <span class="pay-tab-text">
+              <strong data-i18n="pay.tributeTitle">Tribute • МИР / СБП</strong>
+              <span class="mono" data-i18n="pay.tributeSub">Карты РФ &amp; Visa/MC · RUB</span>
+            </span>
+          </button>
+
+          <button type="button" class="pay-tab" role="tab" aria-selected="false" data-method="gumroad">
+            <span class="pay-tab-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.5" stroke="currentColor" stroke-width="1.7"/><path d="M2.5 12h19M12 2.5c2.6 2.7 4 6 4 9.5s-1.4 6.8-4 9.5c-2.6-2.7-4-6-4-9.5s1.4-6.8 4-9.5Z" stroke="currentColor" stroke-width="1.7"/></svg>
+            </span>
+            <span class="pay-tab-text">
+              <strong data-i18n="pay.gumroadTitle">Gumroad • Global</strong>
+              <span class="mono" data-i18n="pay.gumroadSub">Visa / MC / PayPal / Apple Pay</span>
+            </span>
+          </button>
+
+          <button type="button" class="pay-tab" role="tab" aria-selected="false" data-method="stars">
+            <span class="pay-tab-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 16.9 6.6 19.8l1-6.1L3.2 9.4l6.1-.9L12 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="pay-tab-text">
+              <strong data-i18n="pay.starsTitle">Telegram Stars</strong>
+              <span class="mono" data-i18n="pay.starsSub">Внутри Telegram · XTR</span>
+            </span>
+          </button>
+        </div>
+
+        <!-- Dynamic Payment Info Bar -->
+        <div class="payment-banner" id="paymentBanner">
+          <div class="payment-banner-info">
+            <p id="paymentBannerText"></p>
+          </div>
+          <a id="paymentBannerLink" href="https://t.me/NeuroPluginLabBot?start=tribute" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm"></a>
+        </div>
+
+        <!-- Dynamic 5 Pack Cards -->
+        <div class="pricing-grid" id="pricingGrid" aria-live="polite"></div>
+
+        <!-- Cost Formula Strip -->
+        <div class="rate-strip mono">
+          <span><strong>1K PBR</strong> = 1 Gen</span>
+          <span class="rate-sep">·</span>
+          <span><strong>2K PBR</strong> = 2 Gens</span>
+          <span class="rate-sep">·</span>
+          <span><strong>4K PBR</strong> = 3 Gens</span>
+          <span class="rate-sep">·</span>
+          <span data-i18n="pricing.noExpire">Ключи не сгорают • Без подписок</span>
+        </div>
+
+        <!-- Free Edition Showcase Banner -->
+        <div class="free-banner">
+          <div class="free-banner-media">
+            <img src="assets/product-showcase.jpg" alt="AI PBR Material Studio Free Edition" width="1280" height="720" loading="lazy" />
+          </div>
+          <div class="free-banner-body">
+            <span class="badge badge-gold mono" data-i18n="freeBanner.badge">FREE EDITION • $0</span>
+            <h3 data-i18n="freeBanner.title">Начните бесплатно — плагин со всеми офлайн-инструментами</h3>
+            <p data-i18n="freeBanner.desc">
+              Скачайте базовую версию бесплатно на любой платформе. Полный набор PBR-инструментов, 0-Gen металлы, офлайн-сборщик карт и локальный ComfyUI работают сразу без покупки кредитов.
+            </p>
+            <div class="free-banner-actions">
+              <a href="https://danyasuhon.gumroad.com/l/ai-pbr-studio-free" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="freeBanner.gumroad">Gumroad ($0+)</a>
+              <a href="https://fab.com/s/ebdb23f97dce" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" data-i18n="freeBanner.fab">Fab (Epic Games)</a>
+              <a href="https://github.com/danyasuhonosenko-ops/GitHub_Release_UE5_Material_Studio" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" data-i18n="freeBanner.github">GitHub Releases</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3-Step Activation Strip -->
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num mono">01</span>
+            <div>
+              <h4 data-i18n="steps.s1Title">Выберите пакет</h4>
+              <p data-i18n="steps.s1Desc">Оплатите через Tribute (МИР/СБП), Gumroad или Telegram Stars.</p>
+            </div>
+          </div>
+          <div class="step-card">
+            <span class="step-num mono">02</span>
+            <div>
+              <h4 data-i18n="steps.s2Title">Получите 12-словный ключ</h4>
+              <p data-i18n="steps.s2Desc">Одноразовый ключ приходит мгновенно и сохраняется в Key Vault внутри Telegram-бота.</p>
+            </div>
+          </div>
+          <div class="step-card">
+            <span class="step-num mono">03</span>
+            <div>
+              <h4 data-i18n="steps.s3Title">Активируйте в 1 клик</h4>
+              <p data-i18n="steps.s3Desc">Вставьте ключ во вкладке Activation — баланс сразу доступен в UE5, Blender и 3ds Max.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Platforms Section -->
+    <section class="section" id="platforms">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker mono" data-i18n="platforms.kicker">ПЛАТФОРМЫ</span>
+          <h2 class="section-title" data-i18n="platforms.title">Где скачать и приобрести</h2>
+          <p class="section-subtitle" data-i18n="platforms.subtitle">
+            Официальные витрины NeuroPlugin Lab — выбирайте ту экосистему, в которой привыкли работать.
+          </p>
+        </div>
+
+        <div class="platforms-grid">
+          <article class="platform-card">
+            <div class="platform-top">
+              <div class="icon-box icon-cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5 3.5 7.4v9.2L12 21.5l8.5-4.9V7.4L12 2.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.5 15V9.5h5M9.5 12h3.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <span class="tag mono">EPIC GAMES</span>
+            </div>
+            <h3>Fab Marketplace</h3>
+            <p data-i18n="plat.fabDesc">Официальная страница продукта на площадке Fab от Epic Games для удобной установки и отслеживания обновлений в экосистеме Unreal Engine.</p>
+            <a href="https://fab.com/s/ebdb23f97dce" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-block">
+              <span data-i18n="plat.fabBtn">Открыть на Fab</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="platform-card">
+            <div class="platform-top">
+              <div class="icon-box icon-gold" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.6"/><path d="M12 8v8m-3-5.5c0-1.4 1.3-2 3-2s3 .7 3 2c0 1.4-1.3 1.8-3 2s-3 .7-3 2c0 1.4 1.3 2 3 2s3-.6 3-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              </div>
+              <span class="tag mono">USD • GLOBAL</span>
+            </div>
+            <h3>Gumroad Storefront</h3>
+            <p data-i18n="plat.gumroadDesc">Free Edition ($0+) и все 5 пакетов генераций ($2–$35). Оплата картами Visa/Mastercard, PayPal, Apple Pay и Google Pay по всему миру.</p>
+            <a href="https://danyasuhon.gumroad.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-block">
+              <span data-i18n="plat.gumroadBtn">Открыть Gumroad</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="platform-card">
+            <div class="platform-top">
+              <div class="icon-box icon-cyan" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.76-.24.76-.54v-1.9c-3.11.68-3.77-1.5-3.77-1.5-.51-1.3-1.24-1.64-1.24-1.64-1.02-.7.08-.68.08-.68 1.12.08 1.72 1.16 1.72 1.16 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.1-1.24-5.1-5.53 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.3-2.62 5.25-5.11 5.52.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+              </div>
+              <span class="tag mono">RELEASES</span>
+            </div>
+            <h3>GitHub Public Releases</h3>
+            <p data-i18n="plat.githubDesc">Ветки под каждую версию UE 5.4–5.8, модули для Blender 3.6–5.1+ и 3ds Max 2022–2026 (Corona) с 1-клик установщиком (.bat).</p>
+            <div class="branch-pills">
+              <a href="https://github.com/danyasuhonosenko-ops/GitHub_Release_UE5_Material_Studio/tree/5.4Version" target="_blank" rel="noopener noreferrer" class="branch-pill mono">UE 5.4</a>
+              <a href="https://github.com/danyasuhonosenko-ops/GitHub_Release_UE5_Material_Studio/tree/5.5Version" target="_blank" rel="noopener noreferrer" class="branch-pill mono">UE 5.5</a>
+              <a href="https://github.com/danyasuhonosenko-ops/GitHub_Release_UE5_Material_Studio/tree/5.6Version" target="_blank" rel="noopener noreferrer" class="branch-pill mono">UE 5.6</a>
+              <a href="https://github.com/danyasuhonosenko-ops/GitHub_Release_UE5_Material_Studio/tree/main" target="_blank" rel="noopener noreferrer" class="branch-pill mono branch-main">UE 5.7</a>
+              <a href="https://github.com/danyasuhonosenko-ops/GitHub_Release_UE5_Material_Studio/tree/5.8Version" target="_blank" rel="noopener noreferrer" class="branch-pill mono">UE 5.8</a>
+            </div>
+            <a href="https://github.com/danyasuhonosenko-ops/GitHub_Release_UE5_Material_Studio" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-block">
+              <span data-i18n="plat.githubBtn">Открыть репозиторий</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <article class="platform-card platform-card-highlight">
+            <div class="platform-top">
+              <div class="icon-box icon-gold" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.6 18.6 20c-.25 1.1-.9 1.37-1.82.85l-5.04-3.71-2.43 2.34c-.27.27-.5.5-1.02.5l.36-5.13 9.35-8.44c.4-.36-.09-.56-.63-.2L5.82 13.48.86 11.93c-1.08-.34-1.1-1.08.23-1.6l19.38-7.47c.9-.33 1.69.21 1.43 1.74Z"/></svg>
+              </div>
+              <span class="tag tag-gold mono">МИР · СБП · STARS</span>
+            </div>
+            <h3>@NeuroPluginLabBot</h3>
+            <p data-i18n="plat.tgDesc">Официальный магазин-бот: оплата картами РФ/СБП (Tribute), Telegram Stars и личное хранилище купленных ключей (Key Vault).</p>
+            <div class="platform-links-mini">
+              <a href="https://t.me/NeuroPluginLabBot?start=mykeys" target="_blank" rel="noopener noreferrer" class="inline-link mono" data-i18n="plat.keyVault">Key Vault (мои ключи) ↗</a>
+            </div>
+            <a href="https://t.me/NeuroPluginLabBot" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block">
+              <span data-i18n="plat.tgBtn">Открыть Telegram-бот</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Documentation, Affiliate 30% & Lab Roadmap -->
+    <section class="section" id="resources">
+      <div class="container">
+        <div class="resources-grid">
+          <!-- PDF Manuals -->
+          <article class="resource-card">
+            <span class="section-kicker mono" data-i18n="res.docsKicker">ДОКУМЕНТАЦИЯ</span>
+            <h3 data-i18n="res.docsTitle">Официальные руководства PDF</h3>
+            <p data-i18n="res.docsDesc">Подробные мануалы по установке, настройке, локальному ComfyUI, 4-слойному миксеру и активации ключей.</p>
+            <div class="manual-links">
+              <a href="./AI_PBR_Studio_v2_Manual_RU.pdf" target="_blank" rel="noopener noreferrer" class="manual-btn" id="manualRuBtn">
+                <span class="manual-lang mono">RU</span>
+                <span class="manual-meta">
+                  <strong data-i18n="res.manualRuTitle">Руководство AI PBR Studio v2 (RU)</strong>
+                  <span class="muted mono">PDF • 1.8 MB</span>
+                </span>
+                <span aria-hidden="true">↓</span>
+              </a>
+              <a href="./AI_PBR_Studio_v2_Manual_EN.pdf" target="_blank" rel="noopener noreferrer" class="manual-btn" id="manualEnBtn">
+                <span class="manual-lang mono">EN</span>
+                <span class="manual-meta">
+                  <strong data-i18n="res.manualEnTitle">AI PBR Studio v2 Manual (EN)</strong>
+                  <span class="muted mono">PDF • 1.8 MB</span>
+                </span>
+                <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 30% Affiliate Program -->
+          <article class="resource-card resource-gold">
+            <span class="section-kicker mono" data-i18n="res.affKicker">ПАРТНЁРСКАЯ ПРОГРАММА • 30%</span>
+            <h3 data-i18n="res.affTitle">Зарабатывайте 30% с каждой продажи</h3>
+            <p data-i18n="res.affDesc">Рекомендуйте AI PBR Material Studio коллегам, студентам и зрителям вашего канала — получайте 30% с покупок на всех платформах.</p>
+            <div class="affiliate-links">
+              <a href="https://danyasuhon.gumroad.com/affiliates" target="_blank" rel="noopener noreferrer" class="aff-pill">
+                <span>Gumroad Affiliates</span><span class="mono">30% ↗</span>
+              </a>
+              <a href="https://t.me/NeuroPluginLabBot?start=partner" target="_blank" rel="noopener noreferrer" class="aff-pill">
+                <span data-i18n="res.affTg">Telegram Bot (Stars)</span><span class="mono">30% ↗</span>
+              </a>
+              <a href="https://t.me/tribute/app?startapp=o5WyFqDoTgKN" target="_blank" rel="noopener noreferrer" class="aff-pill">
+                <span data-i18n="res.affTribute">Tribute (МИР / СБП)</span><span class="mono">30% ↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Lab Roadmap -->
+          <article class="resource-card resource-roadmap">
+            <span class="section-kicker mono" data-i18n="res.roadKicker">ДОРОЖНАЯ КАРТА ЛАБОРАТОРИИ</span>
+            <h3 data-i18n="res.roadTitle">Экосистема NeuroPlugin Lab</h3>
+            <div class="roadmap-list">
+              <div class="roadmap-item is-live">
+                <span class="roadmap-dot"></span>
+                <div>
+                  <span class="roadmap-code mono">PRODUCT #01 • LIVE</span>
+                  <strong>AI PBR Material Studio v2.1.5</strong>
+                  <span class="muted" data-i18n="res.road1Desc">UE 5.4–5.8 · Blender 3.6–5.1+ · 3ds Max Corona</span>
+                </div>
+              </div>
+              <div class="roadmap-item is-rd">
+                <span class="roadmap-dot"></span>
+                <div>
+                  <span class="roadmap-code mono">PRODUCT #02 • IN R&amp;D</span>
+                  <strong data-i18n="res.road2Title">Новые инструменты ArchViz &amp; Real-Time</strong>
+                  <span class="muted" data-i18n="res.road2Desc">Следующие AI-пайплайн плагины NeuroPlugin Lab скоро в релизе.</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#top" class="brand">
+            <img src="assets/logo.png" alt="NeuroPlugin Lab" class="brand-logo" width="38" height="38" />
+            <span class="brand-text">
+              <span class="brand-name">NEUROPLUGIN <span class="brand-accent">LAB</span></span>
+              <span class="brand-sub" data-i18n="footer.tagline">AI-инструменты для 3D, ArchViz и Unreal Engine 5</span>
+            </span>
+          </a>
+          <p class="footer-copy">© 2026 NeuroPlugin Lab · Daniil Sukhnosenko</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.community">Сообщество</h4>
+          <a href="https://www.youtube.com/@NeuroPluginLab" target="_blank" rel="noopener noreferrer">YouTube (@NeuroPluginLab)</a>
+          <a href="https://t.me/NeuroPluginLab" target="_blank" rel="noopener noreferrer">Telegram Channel (@NeuroPluginLab)</a>
+          <a href="https://discord.gg/2q85XZyQtz" target="_blank" rel="noopener noreferrer">Discord (EN / RU)</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.products">Покупка и код</h4>
+          <a href="https://t.me/NeuroPluginLabBot" target="_blank" rel="noopener noreferrer">Telegram Shop Bot</a>
+          <a href="https://fab.com/s/ebdb23f97dce" target="_blank" rel="noopener noreferrer">Fab Marketplace</a>
+          <a href="https://danyasuhon.gumroad.com" target="_blank" rel="noopener noreferrer">Gumroad Storefront</a>
+          <a href="https://github.com/danyasuhonosenko-ops/GitHub_Release_UE5_Material_Studio" target="_blank" rel="noopener noreferrer">GitHub Releases</a>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.support">Поддержка</h4>
+          <a href="mailto:hurling-shawl22@bravealias.com">hurling-shawl22@bravealias.com</a>
+          <a href="./AI_PBR_Studio_v2_Manual_RU.pdf" target="_blank" rel="noopener noreferrer" data-i18n="footer.manualRu">PDF-мануал (RU)</a>
+          <a href="./AI_PBR_Studio_v2_Manual_EN.pdf" target="_blank" rel="noopener noreferrer" data-i18n="footer.manualEn">PDF Manual (EN)</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

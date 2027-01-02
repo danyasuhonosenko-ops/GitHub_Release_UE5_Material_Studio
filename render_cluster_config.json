@@ -1,0 +1,13 @@
+{
+  "active_comfy_url": "https://desktop-kbo2jj9.tail754f20.ts.net",
+  "public_gateway_url": "https://desktop-kbo2jj9.tail754f20.ts.net",
+  "primary_node": "https://danya-pc.tail754f20.ts.net:10000",
+  "mirror_node": "https://desktop-kbo2jj9.tail754f20.ts.net:10000",
+  "latest_version": "v2.1.6",
+  "ota_hash": "62836f68cfc715bd",
+  "max_ota_hash": "d18a6756167d37b9",
+  "blender_version": "v2.1.6",
+  "blender_sha": "54281ba6b4cd6ec8",
+  "mcp_sha": "fa775b34c11ff597",
+  "updated_at": 1798901291
+}
